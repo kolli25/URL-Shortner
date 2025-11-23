@@ -1,0 +1,9 @@
+
+
+/* small additions to Tailwind base */
+body { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+/* collapse helper for sidebar (used by admin files) */
+.sidebar-collapsed .sidebar { width: 64px; }
+
+
+

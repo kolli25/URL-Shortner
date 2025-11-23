@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>URL Shortener — Home</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800">
+<div class="max-w-6xl mx-auto p-6">
+<header class="flex items-center justify-between mb-8">
+<h1 class="text-2xl font-bold">Mini URL Shortener</h1>
+<nav class="space-x-4">
+<a href="/admin/login.html" class="text-sm text-indigo-600">Admin</a>
+</nav>
+</header>
+
+
+<main class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<section class="bg-white p-6 rounded-2xl shadow">
+<h2 class="text-lg font-semibold mb-4">Create Short Link</h2>
+<form id="shortenForm" class="space-y-3">
+<input id="url" type="url" placeholder="https://example.com/page" required class="w-full p-3 border rounded" />
+<input id="alias" type="text" placeholder="Optional custom alias (letters, numbers, - _)" class="w-full p-3 border rounded" />
+<div class="flex gap-2">
+<button class="px-4 py-2 bg-indigo-600 text-white rounded" type="submit">Shorten</button>
+<button id="refresh" type="button" class="px-4 py-2 border rounded">Refresh list</button>
+</div>
+</form>
+<div id="output" class="mt-4"></div>
+</section>
+
+
+<section class="bg-white p-6 rounded-2xl shadow">
+<h2 class="text-lg font-semibold mb-4">Your Links</h2>
+<div id="links" class="space-y-3"></div>
+</section>
+</main>
+
+
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
